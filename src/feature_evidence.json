@@ -1,0 +1,64 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-build-a-frontend-dashboard-that-displays-a-list-of-cryptocurrencies-with-their-current-prices-and-24-hour-percentage-changes-showing-positive-changes-in-green-and-negative-changes-in-red",
+      "featureTitle": "Build a frontend dashboard that displays a list of cryptocurrencies with their current prices and 24-hour percentage changes, showing positive changes in green and negative changes in red",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CryptoCard.tsx",
+        "frontend/src/components/CryptoDashboard.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-functionality-to-add-new-cryptocurrencies-to-track-through-a-form-with-fields-for-coin-name-symbol-current-price-and-24-hour-change-percentage",
+      "featureTitle": "Implement functionality to add new cryptocurrencies to track through a form with fields for coin name, symbol, current price, and 24-hour change percentage",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/AddCryptoForm.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-modern-professional-financial-theme-with-a-clean-design-aesthetic-using-deep-navy-backgrounds-gold-accents-for-positive-highlights-and-clear-typography-optimized-for-displaying-numerical-data-and-financial-information",
+      "featureTitle": "Apply a modern, professional financial theme with a clean design aesthetic using deep navy backgrounds, gold accents for positive highlights, and clear typography optimized for displaying numerical data and financial information",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

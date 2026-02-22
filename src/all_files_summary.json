@@ -1,0 +1,18 @@
+{
+  "backend/main.mo": "Motoko actor defining a Coin type and providing functions to add coins (with duplicate prevention) and query all coins from a Map-based storage.",
+  "feature_evidence.json": "Feature evidence report documenting three implemented features: crypto dashboard with color-coded changes, add crypto form, and professional financial theme with navy/gold styling.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of frontend files describing the crypto tracking app's components, hooks, and styling configuration.",
+  "frontend/index.css": "Tailwind CSS base styles defining OKLCH color system variables for light and dark themes with navy backgrounds, gold accents, and financial UI tokens.",
+  "frontend/index.html": "HTML entry point for the CryptoApp React application with root div and module script reference.",
+  "frontend/src/App.tsx": "Main app component with sticky header, two sections (add crypto form and portfolio dashboard), footer with caffeine.ai attribution, and professional financial branding.",
+  "frontend/src/components/AddCryptoForm.tsx": "Form component with validation for adding cryptocurrencies (name, symbol, price, 24h change) using React Query mutation and toast notifications.",
+  "frontend/src/components/CryptoCard.tsx": "Card component displaying individual cryptocurrency with icon, name, symbol, formatted price, and color-coded 24h change with trending indicators.",
+  "frontend/src/components/CryptoDashboard.tsx": "Dashboard component that fetches and displays all coins in a responsive grid with loading spinner, error alert, and empty state handling.",
+  "frontend/src/hooks/useActor.ts": "React Query hook managing backend actor creation with Internet Identity authentication, automatic query invalidation on identity changes, and anonymous fallback.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React hook and provider for Internet Identity authentication on ICP, managing login state, identity persistence, and AuthClient integration with configurable options.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching all coins and adding new coins via the backend actor, with automatic cache invalidation on mutations.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a financial-themed color palette using OKLCH color space, including navy backgrounds, gold accents, and dark mode support.",
+  "frontend/src/main.tsx": "Application entry point that sets up React root with QueryClient and InternetIdentityProvider wrappers around the main App component.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom colors mapped to CSS variables, custom border radius, animations, and typography/container query plugins.",
+  "project_state.json": "Project metadata tracking completed features (dashboard display, add coin form, financial theme) and pending backend actor implementation for cryptocurrency data management."
+}

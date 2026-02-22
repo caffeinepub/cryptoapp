@@ -1,0 +1,88 @@
+{
+  "kind": "build_request",
+  "title": "Create cryptocurrency tracking application",
+  "projectName": "Crypto Tracker",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a backend actor that stores and manages cryptocurrency data including coin name, symbol, current price, and 24-hour price change percentage",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend stores cryptocurrency records with name, symbol, price, and 24h change fields",
+        "Backend provides methods to add, update, retrieve, and list cryptocurrencies"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Build a frontend dashboard that displays a list of cryptocurrencies with their current prices and 24-hour percentage changes, showing positive changes in green and negative changes in red",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dashboard displays cryptocurrency cards showing name, symbol, current price, and 24h change",
+        "Positive price changes are displayed in green",
+        "Negative price changes are displayed in red",
+        "UI is responsive and works on mobile and desktop"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement functionality to add new cryptocurrencies to track through a form with fields for coin name, symbol, current price, and 24-hour change percentage",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form allows users to input cryptocurrency name, symbol, price, and 24h change",
+        "Form validates that all required fields are filled",
+        "Successfully added cryptocurrencies appear in the dashboard immediately",
+        "Form resets after successful submission"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Apply a modern, professional financial theme with a clean design aesthetic using deep navy backgrounds, gold accents for positive highlights, and clear typography optimized for displaying numerical data and financial information",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Application uses a cohesive color scheme with navy backgrounds and gold accents",
+        "Typography is clear and optimized for reading financial data",
+        "Layout is clean and professional, appropriate for a financial tracking tool",
+        "Design maintains consistency across all screens and components"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use Motoko for backend implementation",
+    "Use React with TypeScript for frontend",
+    "Use Tailwind CSS for styling",
+    "Follow single-actor architecture pattern"
+  ],
+  "nonGoals": [
+    "Real-time price updates from external APIs",
+    "User authentication or multi-user support",
+    "Historical price charts or graphs",
+    "Integration with external cryptocurrency exchanges"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Cryptocurrency coin icon illustration showing stacked gold coins (crypto-icon.dim_256x256.png)"
+    ],
+    "edits": []
+  }
+}

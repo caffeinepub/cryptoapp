@@ -1,0 +1,9 @@
+{
+  "frontend/src/App.tsx": "Main application component with header, footer, and sections for adding cryptocurrencies and displaying the portfolio dashboard with professional financial theme styling.",
+  "frontend/src/components/CryptoDashboard.tsx": "Dashboard component that fetches and displays all cryptocurrencies in a responsive grid layout with loading and empty states.",
+  "frontend/src/components/CryptoCard.tsx": "Reusable card component displaying individual cryptocurrency information including icon, name, symbol, price, and color-coded 24h change with trend indicators.",
+  "frontend/src/components/AddCryptoForm.tsx": "Form component for adding new cryptocurrencies with validation, featuring inputs for name, symbol, price, and 24h change with success/error feedback.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching all coins and adding new coins with automatic cache invalidation.",
+  "frontend/src/index.css": "Global styles with OKLCH color system implementing deep navy backgrounds, gold accents, and success/destructive colors for the financial theme.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom gold and navy colors, professional font families (Inter and JetBrains Mono), and financial theme design tokens."
+}
